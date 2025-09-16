@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: Json- Pdf
+
+server:
+  port: 8080
+  servlet:
+    context-path: /json-pdf
+
+logging:
+  pattern:
+    - console
+  level:
+    root: error
+    com.syed.json2pdf: debug
+    org.springframework.web.filter.CommonsRequestLoggingFilter: debug
+    org.springframework.web: error
+
+schedule:
+  a:
+    input-path: C:\Users\syedh\Downloads\f1040sa.pdf
+    output-path: C:\Users\syedh\Downloads\f1040sa-1.pdf
+  b:
+    input-path: C:\Users\syedh\Downloads\f1040sb.pdf
+    output-path: C:\Users\syedh\Downloads\f1040sb-1.pdf
+  c:
+    input-path: C:\Users\syedh\Downloads\f1040sc.pdf
+    output-path: C:\Users\syedh\Downloads\f1040sc-1.pdf
+  d:
+    input-path: C:\Users\syedh\Downloads\f1040sd.pdf
+    output-path: C:\Users\syedh\Downloads\f1040sd-1.pdf
+  e:
+    input-path: C:\Users\syedh\Downloads\f1040se.pdf
+    output-path: C:\Users\syedh\Downloads\f1040se-1.pdf
+  f:
+    input-path: C:\Users\syedh\Downloads\f1040sf.pdf
+    output-path: C:\Users\syedh\Downloads\f1040sf-1.pdf
